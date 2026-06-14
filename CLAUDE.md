@@ -18,10 +18,10 @@
 用户会提供一个雨课堂课件 URL，例如：
 
 ```
-https://changjiang.yuketang.cn/m/v2/lesson/student/1690894775362312448/presentation/1690894885236314112
+https://changjiang.yuketang.cn/m/v2/lesson/.../presentation/...
 ```
 
-以及一个保存目录，例如 `exp1_guide`。
+以及一个保存目录，例如 `/path/to/output`。
 
 ## 爬取流程
 
@@ -71,12 +71,12 @@ https://changjiang.yuketang.cn/m/v2/lesson/student/1690894775362312448/presentat
 
 ## 示例调用
 
-用户："把 https://... 的雨课堂 PPT 爬到 /home/lewis/edu/exp1_guide"
+用户："把 `<雨课堂课件URL>` 的雨课堂 PPT 爬到 `<目标目录>`"
 
 执行：
 1. 检查 `~/.kimi-webbridge/bin/kimi-webbridge status`
 2. navigate 到该 URL
 3. evaluate 提取 slide items
-4. mkdir -p `/home/lewis/edu/exp1_guide`
+4. mkdir -p `<目标目录>`
 5. 按顺序下载所有图片
 6. ls 目录确认数量

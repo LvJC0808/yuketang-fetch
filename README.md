@@ -37,7 +37,7 @@ git clone https://github.com/yourname/claude-yuketang-ppt-skill.git \
 
 在 Claude Code 中，直接描述你的需求即可，例如：
 
-> 把 https://changjiang.yuketang.cn/m/v2/lesson/student/1690894775362312448/presentation/1690894885236314112 的雨课堂 PPT 爬到 /home/lewis/edu/exp1_guide
+> 把 `<雨课堂课件URL>` 的雨课堂 PPT 爬到 `<目标目录>`
 
 Claude 会自动匹配本 skill 并执行：
 
