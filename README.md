@@ -27,11 +27,11 @@
 将本仓库克隆到 Claude Code skills 目录：
 
 ```bash
-git clone https://github.com/yourname/claude-yuketang-ppt-skill.git \
+git clone https://github.com/LvJC0808/claude-yuketang-ppt-skill.git \
   ~/.claude/skills/yuketang-ppt
 ```
 
-或者手动复制 `CLAUDE.md` 到 `~/.claude/skills/yuketang-ppt/CLAUDE.md`。
+或者手动复制 `SKILL.md` 到 `~/.claude/skills/yuketang-ppt/SKILL.md`。
 
 ## 使用
 
@@ -51,7 +51,7 @@ Claude 会自动匹配本 skill 并执行：
 
 ```
 .
-├── CLAUDE.md      # Claude Code skill 主体说明
+├── SKILL.md      # Claude Code skill 主体说明
 ├── README.md      # 本文件
 └── LICENSE        # MIT 许可证
 ```
